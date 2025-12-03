@@ -1,0 +1,10 @@
+com\university\dao\UserDAO.class
+com\university\dao\IssueDAO.class
+com\university\model\Comment.class
+com\university\model\Department.class
+com\university\model\User.class
+com\university\dao\DepartmentDAO.class
+com\university\dao\CommentDAO.class
+com\university\model\Issue.class
+com\university\servlet\AssignIssueServlet.class
+com\university\dao\DatabaseConnection.class

@@ -1,0 +1,172 @@
+/* Custom CSS for University Issue Management System */
+
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --info-color: #3b82f6;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    font-weight: 600;
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.badge {
+    padding: 0.5em 0.8em;
+    font-weight: 500;
+}
+
+.table {
+    background: white;
+    border-radius: 8px;
+}
+
+.table thead th {
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.alert {
+    border: none;
+    border-radius: 8px;
+}
+
+.stats-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.stats-card h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.stats-card h6 {
+    color: rgba(255,255,255,0.9);
+    font-size: 0.9rem;
+}
+
+.issue-card {
+    border-left: 4px solid var(--primary-color);
+    padding: 15px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 8px;
+}
+
+.issue-card.high-priority {
+    border-left-color: var(--danger-color);
+}
+
+.issue-card.medium-priority {
+    border-left-color: var(--warning-color);
+}
+
+.issue-card.low-priority {
+    border-left-color: var(--success-color);
+}
+
+.priority-badge-critical {
+    background-color: var(--danger-color);
+}
+
+.priority-badge-high {
+    background-color: #ff6b6b;
+}
+
+.priority-badge-medium {
+    background-color: var(--warning-color);
+}
+
+.priority-badge-low {
+    background-color: var(--success-color);
+}
+
+.status-open {
+    background-color: var(--primary-color);
+}
+
+.status-assigned {
+    background-color: var(--info-color);
+}
+
+.status-in-progress {
+    background-color: var(--warning-color);
+}
+
+.status-resolved {
+    background-color: var(--success-color);
+}
+
+.status-closed {
+    background-color: #6c757d;
+}
+
+.status-rejected {
+    background-color: var(--danger-color);
+}
+
+@media (max-width: 768px) {
+    .stats-card h2 {
+        font-size: 2rem;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+}
